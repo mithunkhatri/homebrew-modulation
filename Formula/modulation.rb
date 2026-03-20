@@ -5,23 +5,23 @@
 class Modulation < Formula
   desc "High-performance, cross-platform TUI radio player."
   homepage "https://github.com/mithunkhatri/modulation"
-  version "1.0.8"
+  version "1.0.1"
   license "MIT"
 
   depends_on "ffmpeg"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/mithunkhatri/modulation/releases/download/v1.0.8/modulation_darwin_amd64.tar.gz"
-      sha256 "c43ec212aaf38713716a30e4ac77fb32cbf4664f7a7a62885d808d8cfad7c6f2"
+      url "https://github.com/mithunkhatri/modulation/releases/download/v1.0.1/modulation_darwin_amd64.tar.gz"
+      sha256 "1905f5dd53cc25161d7b1c466a5b54e0232d4f2f08d826d1c3b415d226126805"
 
       define_method(:install) do
         bin.install "modulation"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/mithunkhatri/modulation/releases/download/v1.0.8/modulation_darwin_arm64.tar.gz"
-      sha256 "d0d659d59a83de7b6a299018c4910cad2e2e4e70d185a379c5e19ec7874d7cbd"
+      url "https://github.com/mithunkhatri/modulation/releases/download/v1.0.1/modulation_darwin_arm64.tar.gz"
+      sha256 "b98fc1d1c6eb1d0f6fb1049d3ed559d639b0e92e7402e82f14a255709e1600b6"
 
       define_method(:install) do
         bin.install "modulation"
@@ -31,15 +31,15 @@ class Modulation < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mithunkhatri/modulation/releases/download/v1.0.8/modulation_linux_amd64.tar.gz"
-      sha256 "4b8fc223ae9e67d52124880bd550eba8efd497d380a357e741fcb03e5d2a47a1"
+      url "https://github.com/mithunkhatri/modulation/releases/download/v1.0.1/modulation_linux_amd64.tar.gz"
+      sha256 "80b70ef5f59611faf178bd74f48939903b7c8359d2ab84d7ad497b8fcf4a81c5"
       define_method(:install) do
         bin.install "modulation"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mithunkhatri/modulation/releases/download/v1.0.8/modulation_linux_arm64.tar.gz"
-      sha256 "f510c46c4c29fce1fd0998beb8c02da777ae3eb7b07afeb806752cbfb7242612"
+      url "https://github.com/mithunkhatri/modulation/releases/download/v1.0.1/modulation_linux_arm64.tar.gz"
+      sha256 "35a721d79942c288683929af83523979285340c770024a93a61ea24af4d63b06"
       define_method(:install) do
         bin.install "modulation"
       end
